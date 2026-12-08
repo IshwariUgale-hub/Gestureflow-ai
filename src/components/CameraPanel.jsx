@@ -9,6 +9,8 @@ import useCamera from '../hooks/useCamera'
 import useHandLandmarker from '../hooks/useHandLandmarker'
 import HandLandmarkOverlay from './HandLandmarkOverlay'
 import { classifyGesture } from '../utils/gestureClassifier'
+import GestureCanvas from './GestureCanvas'
+
 
 function CameraPanel() {
     const {
@@ -182,7 +184,14 @@ function CameraPanel() {
                 )}
 
             </div>
+
+            <div className="mt-6">
+                <GestureCanvas gesture={currentGesture} />
+            </div>
+
+
         </div>
+
     )
 }
 
